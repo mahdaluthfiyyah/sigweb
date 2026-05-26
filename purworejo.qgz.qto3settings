@@ -1,0 +1,57 @@
+{
+  "KEYFRAMES": {
+    "camera": {
+      "groups": []
+    },
+    "layers": {
+      "ADM_JAWA_TENGAH_KEC_c6a1e098_e77d_4604_82ab_a121f6b674b0": {
+        "enabled": true,
+        "groups": []
+      },
+      "fp:acc08058": {
+        "enabled": true,
+        "groups": []
+      },
+      "pwj_a28164b0_825c_458b_a2ce_437ac09879dc": {
+        "enabled": true,
+        "groups": []
+      },
+      "pwr_a6e2fe94_1c7e_4752_82aa_339afaacaa2a": {
+        "enabled": true,
+        "groups": []
+      }
+    },
+    "repeat": false
+  },
+  "LAYERS": [
+    {
+      "geomType": 3,
+      "layerId": "pwj_a28164b0_825c_458b_a2ce_437ac09879dc",
+      "name": "pwj",
+      "properties": {},
+      "visible": false
+    },
+    {
+      "geomType": 3,
+      "layerId": "pwr_a6e2fe94_1c7e_4752_82aa_339afaacaa2a",
+      "name": "pwr",
+      "properties": {},
+      "visible": false
+    },
+    {
+      "geomType": 3,
+      "layerId": "ADM_JAWA_TENGAH_KEC_c6a1e098_e77d_4604_82ab_a121f6b674b0",
+      "name": "ADM_JAWA_TENGAH_KEC",
+      "properties": {},
+      "visible": false
+    },
+    {
+      "geomType": 0,
+      "layerId": "fp:acc08058",
+      "name": "Flat Plane",
+      "properties": {},
+      "visible": false
+    }
+  ],
+  "Version": 20800
+}
